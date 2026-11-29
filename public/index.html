@@ -1,0 +1,36 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>MEISTAD — Église de Verneuil-en-Halatte</title>
+<meta name="description" content="Plateforme de l’église MEISTAD : direct, vidéothèque, actualités, communauté et École du dimanche.">
+<meta property="og:title" content="MEISTAD"><meta property="og:image" content="images/eglise-fond.jpg">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#accueil" aria-label="MEISTAD MARANATHA, accueil"><img src="images/logo-maranatha.jpg" alt=""><span id="bn">MEISTAD MARANATHA</span></a>
+    <p class="sidebar-caption">Communauté chrétienne</p>
+    <nav id="nav" aria-label="Navigation principale"></nav>
+    <div class="sidebar-verse"><span aria-hidden="true">✦</span><p>Jésus revient.<br>Préparons nos cœurs.</p></div>
+  </aside>
+  <div class="main-column">
+    <header class="topbar">
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir la navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+      <form class="global-search" id="global-search" role="search">
+        <label class="sr-only" for="global-search-input">Rechercher dans les vidéos et enseignements</label>
+        <input id="global-search-input" type="search" placeholder="Rechercher un enseignement, une vidéo…" autocomplete="off">
+        <button class="icon-button search-submit" type="submit" aria-label="Lancer la recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      </form>
+      <div class="top-actions">
+        <div class="notification-wrap">
+          <button class="icon-button notification-toggle" id="notification-toggle" type="button" aria-label="Annonces de la communauté" aria-expanded="false" aria-controls="notification-panel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg><span class="notification-count" id="notification-count" hidden></span>
+          </button>
+          <section class="notification-panel" id="notification-panel" aria-label="Annonces de la communauté" hidden></section>
+        </div>
+        <a class="profile-link" id="profile-link" href="#connexion"><span class="profile-avatar" aria-hidden="true">M</span><span id="profile-name">Mon espace</span></a>
+      </div>
+    </header>
+    <div class="mq" id="mq"></div>
+    <main id="app"></main>
+    <div class="tb" id="tb"></div>
+    <footer id="ft"></footer>
+  </div>
+</div>
+<script src="script.js" defer></script></body></html>
